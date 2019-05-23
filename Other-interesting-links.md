@@ -1,0 +1,11 @@
+Links relevant to reproducible research in MRI that don't fit in the other categories (perhaps when enough similarity exists here a new category can also be created!)
+
+* https://www.nextflow.io/ - **Nextflow** Enables scalable and reproducible scientific workflows using software containers. It allows the adaptation of pipelines written in the most common scripting languages.
+* https://www.sylabs.io/ - **Sylabs Singularity** an open source, container solution for compute based workloads.
+* http://joss.theoj.org/ - **Journal of Open Source Software**
+* [International Brain Initiative](https://www.internationalbraininitiative.org/news/incf-brings-international-brain-initiatives-together-align-systems-and-data-standards)
+* https://www.nih.gov/research-training/rigor-reproducibility
+* https://neuronline.sfn.org/Collections/Promoting-Awareness-and-Knowledge-to-Enhance-Scientific-Rigor-in-Neuroscience
+* https://www.nature.com/collections/yglmshrkbg - A collection of papers on Human Brain MRI Reproducibility
+* https://www.sciencedirect.com/science/article/pii/S0896627318310390 - Neuron Article: "The Costs of Reproducibility"
+* https://www.nc3rs.org.uk/camaradesnc3rs-systematic-review-facility-syrf - The CAMARADES/ NC3Rs Systematic Review Facility (SyRF)
