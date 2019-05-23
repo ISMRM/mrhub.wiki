@@ -8,6 +8,9 @@ Links to some of the large cohort MR studies.
 * http://www.cam-can.org/ - **Cambridge Centre for Ageing and Neuroscience**
 * http://fcon_1000.projects.nitrc.org/indi/abide/ - **ABIDE**
 * http://fcon_1000.projects.nitrc.org/fcpClassic/FcpTable.html - **1000 Functional Connectomes**
-
+* https://abcdstudy.org/ - **ABCD**
+* https://www.ppmi-info.org/tag/mri/ - **Parkinson's Progression Markers Initiative**
 
 (please can someone add more info where it is missing, as this takes time!)
+
+As this list gets longer it may be necessary to define what we mean by 'large'...
