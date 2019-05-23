@@ -11,6 +11,11 @@ Links to some of the large cohort MR studies.
 * https://abcdstudy.org/ - **ABCD**
 * https://www.ppmi-info.org/tag/mri/ - **Parkinson's Progression Markers Initiative**
 
+Other MRI data compilations:
+* http://braintumorsegmentation.org/ -- **BRATS Challenges** - includes datasets with segmentation information of brain tumors that has been used for segmentation challenges
+* [RIDER Collections](https://wiki.cancerimagingarchive.net/display/Public/RIDER+Collections)
+
+
 (please can someone add more info where it is missing, as this takes time!)
 
 As this list gets longer it may be necessary to define what we mean by 'large'...
