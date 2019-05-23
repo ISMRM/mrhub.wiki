@@ -1,5 +1,6 @@
 Links relevant to reproducible research in MRI that don't fit in the other categories (perhaps when enough similarity exists here a new category can also be created!)
 
+* https://codeocean.com/ - **Code Ocean** Allows creation of containerised version of software, including executing the code in the cloud.
 * https://www.nextflow.io/ - **Nextflow** Enables scalable and reproducible scientific workflows using software containers. It allows the adaptation of pipelines written in the most common scripting languages.
 * https://www.sylabs.io/ - **Sylabs Singularity** an open source, container solution for compute based workloads.
 * http://joss.theoj.org/ - **Journal of Open Source Software**
