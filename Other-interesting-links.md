@@ -10,5 +10,4 @@ Links relevant to reproducible research in MRI that don't fit in the other categ
 * https://www.nature.com/collections/yglmshrkbg - A collection of papers on Human Brain MRI Reproducibility
 * https://www.sciencedirect.com/science/article/pii/S0896627318310390 - Neuron Article: "The Costs of Reproducibility"
 * https://www.nc3rs.org.uk/camaradesnc3rs-systematic-review-facility-syrf - The CAMARADES/ NC3Rs Systematic Review Facility (SyRF)
-* https://www.nitrc.org/ - **Neuroimaging Tools and Resources Collaboratory**
 * https://www.openmicroscopy.org/ - **Open Microscopy** - Not directly MRI-related - but an interesting example for scientific imaging data
