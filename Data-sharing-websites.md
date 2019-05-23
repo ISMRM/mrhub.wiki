@@ -5,4 +5,8 @@ Specific to MRI:
 * https://openneuro.org/ - **OpenNEURO** - A free and open platform for sharing MRI, MEG, EEG, iEEG, and ECoG data
 
 Generic:
-* https://osf.io/ - **Open Science Framework** - Free to archive data (funded by the [Center for Open Science](cos.io) - a non-profit organization). Max individual file size: 5GB ([see here](http://help.osf.io/m/faqs/l/726460-faqs#what-is-the-individual-file-size-limit)). Currently no cap on data per user or per project.
+* https://osf.io/ - **Open Science Framework** - Free to archive data (funded by the [Center for Open Science](cos.io) - a non-profit organization). Max individual file size: 5 GB ([see here](http://help.osf.io/m/faqs/l/726460-faqs#what-is-the-individual-file-size-limit)). Currently no cap on data per user or per project.
+* https://zenodo.org/ - **Zenodo** - Free to archive data, up to 50 GB per project.
+
+A longer list is available here: https://www.nature.com/sdata/policies/repositories#general
+
