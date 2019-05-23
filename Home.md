@@ -1,0 +1,8 @@
+## Welcome to the MR-Hub wiki!
+
+The idea of this wiki is to crowd-source useful information for the ISMRM community regarding reproducible research. It will inevitably start off without a large amount of content - so **everyone** is encouraged to add content!
+
+To start things off, some useful links:
+
+* https://ismrm.github.io/rrsg/QuestionnaireSummary/ - Summary of the results of the 2019 questionnaire run by the ISMRM Reproducible Research Study Group. You can also jump straight to the list of software packages that were mentioned in this survey by [clicking here](https://ismrm.github.io/rrsg/QuestionnaireSummary/#what-software-tools-are-you-using-in-your-research-are-they-open-source).
+* 
