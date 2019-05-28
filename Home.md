@@ -1,5 +1,7 @@
 ## Welcome to the MR-Hub wiki!
-![](https://github.com/ISMRM/mrhub/mrhub_images/MRHub_wiki_small.png?raw=true)
+
+![](https://github.com/ISMRM/mrhub/blob/master/images_mrhub/MRHub_wiki_small.png?raw=true)
+
 The idea of this wiki is to crowd-source useful information for the ISMRM community regarding reproducible research. It will inevitably start off without a large amount of content - so **everyone** is encouraged to add content!
 
 To start things off, some useful links:
