@@ -8,7 +8,7 @@ To start things off, some useful links:
 * https://cos.io/top/ - **TOP Guidelines** - The Transparency and Openness Promotion guidelines were compiled by the Center for Open Science. As of April 2019 over 1,100 journals have signed up to implementing parts of these recommendations.
 * http://www.opensourceimaging.org/ - **Open Source Imaging** - A project to build an open-source MRI scanner. Website contains many useful links and information.
 
-Other indices of software:
+Other indexes of software:
 * https://idoimaging.com/ - **I do imaging**
 * https://www.nitrc.org/ - **Neuroimaging Tools and Resources Collaboratory**
  
