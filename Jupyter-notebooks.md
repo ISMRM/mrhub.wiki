@@ -1,1 +1,5 @@
-(I think Jupyter notebooks and 'Binder' and so on deserve their own separate page here - but someone needs to write it please!)
+
+
+
+* https://jupyter.org/  Jupyter Notebooks. Notebooks for interactive computing with support for various languages.
+* https://mybinder.org/  Binder - Make repositories of Jupyter notebook accessible from the net.
