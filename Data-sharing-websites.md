@@ -2,6 +2,7 @@ A list of websites that might be suitable for hosting MR-related data.
 
 Specific to MRI:
 * http://mridata.org/ - **mridata.org** - A website created specifically to host k-space datasets from MRI
+* https://fastmri.med.nyu.edu/ - **fastmri** - The fast MRI data set.
 * https://openneuro.org/ - **OpenNEURO** - A free and open platform for sharing MRI, MEG, EEG, iEEG, and ECoG data
 
 Generic:
